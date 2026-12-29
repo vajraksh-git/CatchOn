@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="catchon-title">
+  <title id="catchon-title">CatchOn</title>
+  <rect width="64" height="64" rx="15" fill="#14243b"/>
+  <path d="M28 19H21a9 9 0 0 0-9 9v2a9 9 0 0 0 9 9h6" fill="none" stroke="#b7caff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 45h7a9 9 0 0 0 9-9v-2a9 9 0 0 0-9-9h-6" fill="none" stroke="#8ee8cb" stroke-width="5" stroke-linecap="round"/>
+  <path d="m25 36 14-8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>

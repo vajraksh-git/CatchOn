@@ -1,0 +1,44 @@
+# Credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Dependencies, build output and local tools
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/
+*.local
+
+# Local development and evaluation materials
+/screenshots/
+/video/
+*.test.*
+/test.js
+/test-lessons.js
+/lecture-fixture.js
+/evaluate*.js
+/diagnose-api.mjs
+/generate-lecture.ps1
+/grounding.js
+/hosted.js
+/server.js
+/*.md
+!/README.md
